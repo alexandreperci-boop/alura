@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <style>
+        article img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;  
+    margin: 80px auto; 
+    border-radius: 90px;
+}
+        header {background-color: #1361b4;color:#12344; text-align: center;max-width: 800px;
+        margin:auto;border:5px solid #1e4e85;padding:16px;}
+        main {background-color: #252e7c00;color: #891b8d;}
+        
+        img {width: 190px; height: 149px}
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>Meu blog tech</h1>
+        <p>Vou compartilhar conhecimentos sobre tecnologia e programação!</p>
+    </header>
+    <img src="https://i.pinimg.com/736x/1c/30/c5/1c30c50a46ad1b00d597cd30e74427b2.jpg" alt="Eles">
+    <h2>Meu primeiro post</h2>
+    <main>
+        <div><p>Por: Alexandre Perci</p>
+        <h2>Sejam bem-vindos ao meu primeiro blog, aqui nós vamos aprender bastante coisas novas e interessantes!! </p>
+            <button>&#128151 <span>67</span></button>
+        </div>
+        
+        
+
+    </main>
+</body>
+<script> 
+    const botao = document.querySelector ("button");
+    botao.addEventListener ("click", botaoclicado);
+    function botaoclicado() {console.log ("fui clicado");
+        let texto = botao.querySelector("span");
+        texto.textContent++;
+        }
+</script>
+</html>
